@@ -1,0 +1,88 @@
+/* Reset default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f0f0;
+    padding: 5px;
+}
+
+/* Container styles */
+h1 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+h2 {
+    margin-top: 5px;
+    text-align: center;
+}
+
+form {
+    width: 50%;
+    background-color: #6b34d1;
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 5px;
+    margin-left: 25%;
+}
+
+/* Input and label styles */
+label {
+    margin-left: 25%;
+    display: block;
+    margin-bottom: 2px;
+    color: white;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 50%;
+    margin-left: 25%;
+    padding: 5px;
+    margin-bottom: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Button styles */
+#loginBtn, #signupbtn{
+    padding: 10px 20px;
+    margin-left: 25%;
+    background-color: #13da0d;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.fp{
+    margin-left: 25%;
+width: 25%;
+    /* background-color: #6b34d1; */
+    color: black;
+    border: none;
+    /* border-radius: 4px; */
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e737ac;
+}
+
+button:focus {
+    outline: none;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 600px) {
+    form {
+        width: 100%;
+    }
+}

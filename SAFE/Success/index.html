@@ -1,0 +1,56 @@
+<html>
+<head>
+ <title>Firebase Realtime Database Web</title>
+ <script src="https://www.gstatic.com/firebasejs/4.9.0/firebase.js"></script>
+ <script>
+   // Initialize Firebase
+   var config = {
+    apiKey: "AIzaSyCpESVhXbb9ibccg71BolnhOCmGfI4eYjg",
+    authDomain: "fbdb-2022-c7cc8.firebaseapp.com",
+    databaseURL: "https://fbdb-2022-c7cc8-default-rtdb.firebaseio.com",
+    projectId: "fbdb-2022-c7cc8",
+    storageBucket: "fbdb-2022-c7cc8.appspot.com",
+    messagingSenderId: "505067610029",
+    appId: "1:505067610029:web:2fc9a11327a820119c8b24"
+   };
+
+   firebase.initializeApp(config);
+ </script>
+</head>
+<body>
+ <table>
+  <tr>
+   <td>Id: </td>
+   <td><input type="text" name="id" id="user_id" /></td>
+  </tr>
+  <tr>
+   <td>User Name: </td>
+   <td><input type="text" name="user_name" id="user_name" /></td>
+  </tr>
+  <tr>
+  <td>Class Name: </td>
+  <td><input type="text" name="class" id="class" /></td>
+</tr>
+  <tr>
+   <td colspan="2">
+    <input type="button" value="Save" onclick="save_user();" />
+    <input type="button" value="Update" onclick="update_user();" />
+    <input type="button" value="Delete" onclick="delete_user();" />
+    <input type="button" value="DeleteAll" onclick="delete_all();" />
+   </td>
+  </tr>
+ </table>
+ 
+ <h3>Users List</h3>
+ 
+ <table id="tbl_users_list" border="1">
+  <tr>
+   <td>#ID</td>
+   <td>NAME</td>
+   <td>CLASS</td>
+  </tr>
+ </table>
+ 
+</body>
+<script src="app.js"></script>
+</html>

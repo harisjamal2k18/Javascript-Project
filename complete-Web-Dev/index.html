@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login/Signup Form</title>
+    <!-- Firebase JavaScript SDK -->
+    <!-- Your custom JavaScript file -->
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Login/Signup Form</h1>
+    
+    <!-- Login Form -->
+     
+    <h2>Login</h2>      
+    <form id="loginForm">
+        <label for="loginEmail">Email:</label>
+        <input type="email" id="loginEmail" name="loginEmail"><br>
+        
+        <label for="loginPassword">Password:</label>
+        <input type="password" id="loginPassword" required><br><br>
+
+        <button  type="submit" id="loginBtn">Login</button><br>
+       <button class="fp" id="fp">Forgot Password</button>
+    </form>
+    <!-- Signup Form -->
+    <h2>Signup</h2>
+    <form id="signupForm">
+        <label for="signupEmail">Email:</label>
+        <input type="email" id="signupEmail" required><br><br>
+        
+        <label for="signupPassword">Password:</label>
+        <input type="password" id="signupPassword" required><br>
+        
+        <button id="signupbtn" type="submit">Signup</button>
+    </form>
+
+</body>
+<!-- <link href="page2.html"> -->
+<script type="module" src="script.js"></script>
+<!-- <script type="module" src="page2.js"></script> -->
+</html>

@@ -1,0 +1,140 @@
+body{
+    text-align: center;
+}
+
+.header{
+    height: 70px;
+    width: 100%;
+    background-color: #3d3b3b;
+}
+.header h1{
+    margin-top:auto;
+    padding: 10px;
+    color: #fff;
+    
+}
+.content {
+    margin: auto;
+    width: 50%;
+    height: 70px;
+    padding-top: 10px;
+    margin-top: 50px;
+    widows: 50%;
+    border-radius: 15px;
+    background-color: #d6cece;
+    box-shadow: 0px 5px 10px black
+    
+
+
+    /* 
+    background: #f0f0f0;
+    margin-top: 3%;
+    
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    box-shadow: 0px 5px 10px black;
+    height: 400px;
+    overflow: auto; */
+    
+}
+
+input{
+    width: 400px;
+
+    border: none;
+    /* background-color:#696865; */
+    border-bottom: 1px solid white;
+    border-radius: 7px;
+    padding: 10px 10px 10px 10px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    margin-top: -5px;
+    outline: none;
+}
+
+.btn{
+    background-color: blueviolet;
+     /* float: right;*/
+    margin-right: 10px;  
+}
+button{
+    float: right;
+}
+
+
+li{
+    text-decoration: none;
+    list-style: none;
+   color: #000;
+   text-decoration: none !important;
+   width: 100%;
+   /* position: relative; */
+   /* right:4%; */
+   margin-bottom: 10px;
+   height: 50px;
+   padding-left: 20px;
+}
+
+.content-list{
+    margin: auto;
+    width: 50%;
+    height: 300px;
+    padding-top: 10px;
+    margin-top: 30px;
+    widows: 50%;
+    border-radius: 15px;
+    background-color: #d6cece;
+    box-shadow: 0px 5px 10px black;
+    overflow: auto;
+    
+}
+
+.icon3,.icon4{
+    border: none;
+    background-color:#5643c4;
+    position: relative;
+    right:10px;
+    color: #ffffff;
+    float: right;
+    font-size: 20px !important;
+    padding-right: 10px;
+    padding-left: 10px;
+    background-color: none;
+    outline: none;
+    }
+
+.icon3{
+    margin-right: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+.icon4{
+    margin-right: 4px;
+    margin-top: 1px;
+}
+
+.fa-plus, .fa-trash{
+    font-size: 32px;
+}
+
+footer {
+    width: 100%;
+    background: #3d3b3b;
+    margin-top: 80px;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 10px;
+    border-radius: 5px;
+  }
+  .footer-header{
+      color: #ffffff;
+  }
+  .footer-link{
+      text-align: center;
+      color: #ffffff;
+  }
+  .fa-facebook-square, .fa-github, .fa-twitter-square{
+      margin-right: 10px;
+      color:#fff;
+  }

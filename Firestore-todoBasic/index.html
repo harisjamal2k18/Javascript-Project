@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+    <script src="https://www.gstatic.com/firebasejs/6.4.2/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/6.4.2/firebase-firestore.js"></script>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <title>ToDoList</title>
+</head>
+<style>
+    .bold{
+        margin-left: 30px;
+        font-weight: bold;
+        
+        font-family: Arial;
+        padding: 25px;
+    }
+    .expander{
+        padding: 8px;
+        font-size: 20px;
+        margin-left: 20px;
+
+    }
+ 
+
+</style>
+<body>
+        <div class="jumbotron" >
+    <form id='todosubmit'>
+        <input type="text" name='title' id='title' placeholder="Title">
+        <input type="text" name='description' id='description' placeholder="Description">
+        <input type="text" name='time' id='time' placeholder="Time">
+        <input class='btn-primary' type="submit">
+    </form>
+    </div>
+
+    <div id='items' class="spacer">     
+
+    </div>
+    <div class="w3-container">
+    <div id="id01" class="w3-modal">
+            <div class="w3-modal-content">
+              <div class="w3-container">
+                <span onclick="document.getElementById('id01').style.display='none'" class="w3-button w3-display-topright">&times;</span>
+                <h6>Update Value</h6>
+                <form id="modalval">
+                    <br>
+
+                    <input type="text" name="updateName" placeholder="Title" > <br>
+                    <input type="text" name="updateDescription" placeholder="Description" > <br>
+                    <input type="text" name="updateTime" placeholder="Time" > <br>
+
+                    <input type = "submit">
+                    <p>Please refresh after closing</p>
+                    <br>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+
+<script>
+  
+  var firebaseConfig = {
+    apiKey: "AIzaSyCpESVhXbb9ibccg71BolnhOCmGfI4eYjg",
+        authDomain: "fbdb-2022-c7cc8.firebaseapp.com",
+        databaseURL: "https://fbdb-2022-c7cc8-default-rtdb.firebaseio.com",
+        projectId: "fbdb-2022-c7cc8",
+        storageBucket: "fbdb-2022-c7cc8.appspot.com",
+        messagingSenderId: "505067610029",
+        appId: "1:505067610029:web:2fc9a11327a820119c8b24"
+  };
+  // Initialize Firebase
+  firebase.initializeApp(firebaseConfig);
+  const db = firebase.firestore();
+</script>
+
+<script src='appcode.js'></script>
+    
+</body>
+</html>

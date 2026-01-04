@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Firebase CRUD</title>
+  <!-- BOOTSWATCH -->
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://bootswatch.com/5/yeti/bootstrap.min.css" />
+</head>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/9.15.0/firebase-app.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyCpESVhXbb9ibccg71BolnhOCmGfI4eYjg",
+    authDomain: "fbdb-2022-c7cc8.firebaseapp.com",
+    databaseURL: "https://fbdb-2022-c7cc8-default-rtdb.firebaseio.com",
+    projectId: "fbdb-2022-c7cc8",
+    storageBucket: "fbdb-2022-c7cc8.appspot.com",
+    messagingSenderId: "505067610029",
+    appId: "1:505067610029:web:2fc9a11327a820119c8b24"
+  };
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+</script>
+<body class="bg-dark">
+  <!-- ADD TASK -->
+  <div class="container p-4">
+    <div class="row">
+      <div class="col-md-6">
+       
+            <h1 class="h4" style="color: bisque;">Add Task</h1>
+
+            <form id="task-form">
+              <label for="title" style="color: bisque;">S.No:</label>
+              <input type="text" id="task-title" class="form-control" class="My First Title"
+                placeholder="Serial Number" autofocus />
+
+              <label for="description" style="color: bisque;">Name:</label>
+              <input type="text" id="task-description" rows="3" class="form-control" class="My First Title"
+              placeholder="Full Name" autofocus />
+<br>
+              <button class="btn btn-success" id="btn-task-form">Save</button><br><br>
+            </form>
+      </div>
+      <!-- Tasks List -->
+                    <table class="table table-bordered" style="color: white;">
+                        <thead>
+                            <tr class="table table-dark table-striped-columns">
+                                <!-- <th scope="col">Id</th>     -->
+                                <th scope="row" id="sno">SNo</th>
+                                <th scope="col" id="nam">Name</th>
+                                <th scope="col" id="del">Delete</th>
+                                <th scope="col" id="edt">Edit</th>
+                            </tr>
+                        </thead>
+
+    <tbody id="tasks-container"> </tbody>
+</table>
+  <!-- CUSTOM CODE -->
+  <script src="index.js" type="module"></script>
+</body>
+
+</html>
